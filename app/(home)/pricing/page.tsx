@@ -79,6 +79,7 @@ export default function PricingPage() {
                 priceSubtext="$39 per month for a monthly plan."
                 cta="Upgrade to Pro"
                 ctaHref="/registry/billing"
+                upgrade
                 highlighted
                 features={[
                   {
@@ -143,6 +144,7 @@ export default function PricingPage() {
                 priceDetails="per month for an annual plan."
                 priceSubtext="$199 per month for a monthly plan."
                 cta="Upgrade to Team"
+                upgrade
                 ctaHref="/registry/billing"
                 features={[
                   {
@@ -255,6 +257,8 @@ interface PricingCardProps {
   ctaHref: string;
   features: Feature[];
   highlighted?: boolean;
+  /** Paints the button in the upgrade gradient the editor and Studio use. */
+  upgrade?: boolean;
 }
 
 function PricingCard({
@@ -267,6 +271,7 @@ function PricingCard({
   ctaHref,
   features,
   highlighted = false,
+  upgrade = false,
 }: PricingCardProps) {
   return (
     <div
@@ -312,8 +317,8 @@ function PricingCard({
         <Link
           href={ctaHref}
           className={`block text-center px-6 py-3 rounded-lg font-medium transition-colors ${
-            highlighted
-              ? 'bg-pink-600 hover:bg-pink-700 text-white'
+            upgrade
+              ? 'bg-linear-135 from-(--upgrade-from) to-(--upgrade-to) text-(--upgrade-foreground) hover:from-(--upgrade-from-hover) hover:to-(--upgrade-to-hover)'
               : 'bg-blue-600 hover:bg-blue-700 text-white'
           }`}
         >

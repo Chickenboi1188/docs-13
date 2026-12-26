@@ -54,7 +54,9 @@ Viz's `index.css` changes.
   Edge colors use the editor's transition ramps (`--sp-ramp-<c>-edge`/`-label`).
 - Simulation highlight matches the editor: 4px active outline, 2px ring on
   enabled labels, half-opacity halo on the taken edge, inactive at 0.5.
-- No mono eyebrows, colored status dots, gradients, glass, or bokeh.
+- No mono eyebrows, colored status dots, gradients, glass, or bokeh. The one
+  gradient is the yellow to orange of upgrade buttons (`--upgrade-*` in
+  `app/global.css`), shared with Viz and Studio.
 
 ## Copy
 

@@ -31,6 +31,14 @@
   --color-fd-error: #bd2b29; /* viz danger: red-600 */
   --color-fd-success: #0f7528; /* viz success: green-600 */
 }
+/* Upgrade buttons only, the same in both themes. */
+:root {
+  --upgrade-from: #f8b632; /* viz upgrade-from: yellow-300 */
+  --upgrade-to: #f18622; /* viz upgrade: orange-400 */
+  --upgrade-from-hover: #f9cb50; /* viz upgrade-from-hover: yellow-200 */
+  --upgrade-to-hover: #ffb255; /* viz upgrade-hover: orange-300 */
+  --upgrade-foreground: #15151d; /* viz upgrade-foreground: gray-900 */
+}
 .dark {
   --color-fd-background: #15151d; /* viz canvas: gray-900 */
   --color-fd-foreground: #f5f7f7; /* viz fg: gray-25 */
