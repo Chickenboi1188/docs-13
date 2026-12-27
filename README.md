@@ -233,6 +233,11 @@ Each entry means:
 
 The sync pipeline is implemented in `scripts/docs-sync.mjs`.
 
+Set `DOCS_SOURCE_IDS` to a comma-separated list of `package` keys to build only
+those external sources. Use `*` or leave it unset to build all of them. The same
+selection controls the navigation, page sections tied to a source, Markdown
+output, and search.
+
 For a `"workspace"` source, `pnpm docs:lock` resolves `ref` to an immutable
 commit in `docs-sources.lock.json`. Normal syncs check out that commit into
 `.cache/docs-sources/<repo>/<commit>`. Fumadocs compiles the allowlisted files
