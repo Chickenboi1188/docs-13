@@ -107,17 +107,17 @@ export default {
 With options + listener:
 
 ```js
-import { useInterpret } from '@xstate/vue';
+import { useActorRef } from '@xstate/vue';
 import { someMachine } from '../path/to/someMachine';
 export default {
   setup() {
-    const actor = useInterpret(
-      someMachine,
-      {
+    const actor = useActorRef(
+      someMachine.provide({
         actions: {
           /* ... */
         },
-      },
+      }),
+      {}, // actor options
       (state) => {
         // subscribes to state changes
         console.log(state.value);
