@@ -81,9 +81,9 @@ test('native navigation preserves grouping and flat documentation URLs', async (
     ],
   );
   const studio = tree.children.find((node) => node.name === 'Stately Studio');
-  const design = studio.children.find((node) => node.name === 'Design mode');
+  const design = studio.children.find((node) => node.name === 'Edit machines');
   assert.equal(
-    design.children.find((node) => node.name === 'Generate with AI').url,
+    design.children.find((node) => node.name === 'Create with AI').url,
     '/docs/generate-flow',
   );
 });
